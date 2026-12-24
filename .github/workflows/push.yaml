@@ -35,7 +35,7 @@ jobs:
         with:
           apiKey: ${{ secrets.MANIFEST_API_KEY }}
           bomFilePath: "./bom.json"
-          sbom-version: ""
-          sbom-name: testing-monorepo
+          sbomVersion: ""
+          sbomName: testing-monorepo
           sbom-output: cyclonedx-json
  
